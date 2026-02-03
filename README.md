@@ -21,7 +21,6 @@ A WPF desktop application for viewing vector graphics defined in JSON files.
 ## Sample Files
 
 - `sample-shapes.json` - Example from the specification
-- `sample-complex.json` - More complex demonstration with multiple shapes
 
 ## Architecture & Extensibility
 
