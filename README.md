@@ -26,7 +26,7 @@ A WPF desktop application for viewing vector graphics defined in JSON files.
 
 The application is designed with extensibility in mind:
 
-### Adding New Shape Types - 30 minutes
+### Adding New Shape Types - 1 hour
 
 1. Create a new class implementing `IShape` interface
 2. Add rendering logic in the `Draw` method
@@ -47,7 +47,7 @@ public class Rectangle : IShape
 }
 ```
 
-### Adding New File Formats - 120 minutes
+### Adding New File Formats - 2 hours
 
 1. Create a new class implementing `IDataReader` interface
 2. Implement the `ReadShapes` method to parse your format
@@ -64,7 +64,7 @@ public class XmlDataReader : IDataReader
 }
 ```
 
-### Adding Selection Functionality - 360 minutes
+### Adding Selection Functionality - 8 hours
 
 The architecture supports adding selection features:
 
